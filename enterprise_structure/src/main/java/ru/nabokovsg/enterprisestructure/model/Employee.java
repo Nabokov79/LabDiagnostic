@@ -1,4 +1,4 @@
-package ru.nabokovsg.referencebooks.model;
+package ru.nabokovsg.enterprisestructure.model;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
@@ -11,8 +11,8 @@ import lombok.Setter;
 @AllArgsConstructor
 @NoArgsConstructor
 @Entity
-@Table(name = "employees")
-public class EmployeeLibrary {
+@Table(name = "employee_books")
+public class Employee {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -23,16 +23,6 @@ public class EmployeeLibrary {
     private Long departmentId;
     @Column(name = "source_id")
     private Long sourceId;
-    @Column(name = "branch")
-    private String branch;
-    @Column(name = "department")
-    private String department;
-    @Column(name = "source")
-    private String source;
-    @Column(name = "initials")
-    private String initials;
-    @Column(name = "full_name")
-    private String fullName;
     @Column(name = "name")
     private String name;
     @Column(name = "patronymic")

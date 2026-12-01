@@ -9,22 +9,26 @@ spring:
       server:
         webmvc:
           routes:
+            - id: enterprise-structure
+              uri: lb://enterprise-structure
+              predicates:
+                - Path=/LabDiagnostic/structure/**
             - id: reference-books
               uri: lb://reference-books
               predicates:
-                - Path=/LabDiagnostic/library/**
-            - id: equipment
-              uri: lb://equipment
+                - Path=/LabDiagnostic/book/**
+            - id: equipment-unit
+              uri: lb://equipment-unit
               predicates:
                 - Path=/LabDiagnostic/equipment/**
-            - id: laboratory-lnk
-              uri: lb://laboratory-lnk
+            - id: laboratory-nk
+              uri: lb://laboratory-nk
               predicates:
-                - Path=/LabDiagnostic/lnk/**
-            - id: diagnosis-lnk
-              uri: lb://diagnosis-lnk
+                - Path=/LabDiagnostic/laboratory/nk/**
+            - id: measurement-nk
+              uri: lb://measurement-nk
               predicates:
-                 - Path=/LabDiagnostic/lnk/diagnosis/**
+                - Path=/LabDiagnostic/laboratory/nk/measurement/**
 
 #eureka:
 #  client:
