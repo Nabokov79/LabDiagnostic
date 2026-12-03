@@ -36,4 +36,12 @@ public class MeasurementParameters {
     @JoinColumn(name = "defect_metal_id")
     @JsonIgnore
     private DefectMetal defectMetal;
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "defect_welded_id")
+    @JsonIgnore
+    private DefectWelded defectWelded;
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "repair_metal_id")
+    @JsonIgnore
+    private RepairMetal repairMetal;
 }

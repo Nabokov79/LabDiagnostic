@@ -22,19 +22,19 @@ public class DefectMetal {
     private Long id;
     @Column(name = "diagnostic_date")
     private LocalDate diagnosticDate;
-    @Column(name = "equipmentUnit_id")
+    @Column(name = "equipment_id")
     private Long equipmentUnitId;
     @Column(name = "element_id")
     private Long elementId;
-    @Column(name = "subelement_id")
+    @Column(name = "sub_element_id")
     private Long subElementId;
     @Column(name = "name")
     private String name;
-    @Column(name = "withoutNamingParameter")
+    @Column(name = "without_naming_parameter")
     private Boolean withoutNamingParameter;
     @Column(name = "quality_assessment")
     private String qualityAssessment;
-    @OneToMany(mappedBy = "branch",
+    @OneToMany(mappedBy = "defectMetal",
             orphanRemoval = true,
             cascade = CascadeType.REMOVE,
             fetch = FetchType.LAZY)
