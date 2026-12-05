@@ -1,0 +1,36 @@
+package ru.nabokovsg.measurementnk.dto.recommendation;
+
+import io.swagger.v3.oas.annotations.media.Schema;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Positive;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.Setter;
+
+import java.time.LocalDate;
+
+@Setter
+@Getter
+@AllArgsConstructor
+@Schema(description = "Данные для добавления информации о дефекте металла")
+public class NewRecommendationDto {
+
+    @Schema(description = "Дата диагностики")
+    @NotNull(message = "diagnostic date should not be null")
+    private LocalDate diagnosticDate;
+    @Schema(description = "Идентификатор единицы оборудования")
+    @NotNull(message = "equipmentUnit id should not be null")
+    @Positive(message = "equipmentUnit id can only be positive")
+    private Long equipmentUnitId;
+    @Schema(description = "Идентификатор элемента единицы оборудования")
+    @NotNull(message = "element id should not be null")
+    @Positive(message = "element id can only be positive")
+    private Long elementId;
+    @Schema(description = "Идентификатор первого подэлемента элемента оборудования")
+    @Positive(message = "subElement id can only be positive")
+    private Long subElementId;
+    @Schema(description = "Рекомендация по ремонту элемента оборудования")
+    @NotNull(message = "recommendation should not be null")
+    @Positive(message = "recommendation can only be positive")
+    private String recommendation;
+}

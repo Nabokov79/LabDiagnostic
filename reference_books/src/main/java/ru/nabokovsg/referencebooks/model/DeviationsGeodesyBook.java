@@ -20,12 +20,8 @@ public class DeviationsGeodesyBook {
     private Long id;
     @Column(name = "with_heat_carrier")
     private Boolean withHeatCarrier;
-    @Column(name = "heat_carrier")
-    private String heatCarrier;
     @Column(name = "condition")
     private Boolean condition;
-    @Column(name = "equipment_condition")
-    private String equipmentCondition;
     @Column(name = "acceptable_precipitation")
     private Integer acceptablePrecipitation;
     @Column(name = "max_difference_neighboring_points")
@@ -40,4 +36,12 @@ public class DeviationsGeodesyBook {
     @JoinColumn(name = "documentation_id")
     @JsonIgnore
     private RegulatoryDocumentationBook documentation;
+
+
+    @Column(name = "heat_carrier")
+    private String heatCarrier;
+
+    @Column(name = "equipment_condition")
+    private String equipmentCondition;
+
 }

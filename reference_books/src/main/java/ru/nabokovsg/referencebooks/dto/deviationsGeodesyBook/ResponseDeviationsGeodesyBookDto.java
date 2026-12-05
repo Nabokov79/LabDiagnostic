@@ -13,14 +13,14 @@ public class ResponseDeviationsGeodesyBookDto {
 
     @Schema(description = "Идентификатор")
     private Long id;
-    @Schema(description = "Полное наименование типа оборудования")
-    private String equipmentFullName;
-    @Schema(description = "Нормативно-технический документ")
-    private String documentation;
+    @Schema(description = "Идентификатор типа оборудования")
+    private Long equipmentId;
+    @Schema(description = "Идентификатор нормативно-технического документа")
+    private Long documentationId;
     @Schema(description = "Наличие теплоносителя")
-    private String heatCarrier;
-    @Schema(description = "Старое или новое оборудование")
-    private String equipmentCondition;
+    private Boolean withHeatCarrier;
+    @Schema(description = "Состояние оборудования: true=новое,  false=старое")
+    private Boolean condition;
     @Schema(description = "Максимальная допустимая осадка")
     private Integer acceptablePrecipitation;
     @Schema(description = "Максимальная допустимая разность для соседних точек)")

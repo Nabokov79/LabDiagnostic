@@ -16,6 +16,10 @@ import java.util.List;
 @Schema(description = "Данные для добавления информации о дефекте металла")
 public class UpdateDefectMetalDto {
 
+    @Schema(description = "Идентификатор")
+    @NotNull(message = "id should not be null")
+    @Positive(message = "id can only be positive")
+    private Long id;
     @Schema(description = "Дата диагностики")
     @NotNull(message = "diagnostic date should not be null")
     private LocalDate diagnosticDate;

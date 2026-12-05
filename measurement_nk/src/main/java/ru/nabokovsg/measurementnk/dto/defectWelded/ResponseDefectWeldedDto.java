@@ -33,6 +33,10 @@ public class ResponseDefectWeldedDto {
     private String name;
     @Schema(description = "Номер сварного соединения")
     private Integer weldJointNumber;
+    @Schema(description = "Оценка качества")
+    private String qualityAssessment;
     @Schema(description = "Измеренные размеры дефекта")
     private List<ResponseMeasurementParametersDto> measurementParameters;
+    @Schema(description = "Архивная запись")
+    private Boolean archival;
 }

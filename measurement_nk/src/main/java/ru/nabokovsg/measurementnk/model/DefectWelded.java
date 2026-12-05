@@ -24,10 +24,14 @@ public class DefectWelded {
     private LocalDate diagnosticDate;
     @Column(name = "equipment_id")
     private Long equipmentUnitId;
-    @Column(name = "element_id")
-    private Long elementId;
-    @Column(name = "sub_element_id")
-    private Long subElementId;
+    @Column(name = "first_element_id")
+    private Long firstElementId;
+    @Column(name = "first_sub_element_id")
+    private Long firstSubElementId;
+    @Column(name = "second_element_id")
+    private Long secondElementId;
+    @Column(name = "second_sub_element_id")
+    private Long secondSubElementId;
     @Column(name = "name")
     private String name;
     @Column(name = "standard_size")

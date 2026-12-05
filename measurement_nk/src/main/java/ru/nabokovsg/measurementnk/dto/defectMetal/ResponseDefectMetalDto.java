@@ -29,4 +29,6 @@ public class ResponseDefectMetalDto {
     private Long defectId;
     @Schema(description = "Измеренные размеры дефекта")
     private List<ResponseMeasurementParametersDto> measurementParameters;
+    @Schema(description = "Архивная запись")
+    private Boolean archival;
 }
